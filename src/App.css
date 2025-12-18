@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f9fc;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+.tech-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.technology-card {
+  background: #fff;
+  border-left: 6px solid transparent;
+  border-radius: 8px;
+  padding: 16px;
+  width: 300px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.technology-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.status-not-started { border-left-color: #ff6b6b; }
+.status-in-progress { border-left-color: #4ecdc4; }
+.status-completed { border-left-color: #45b7d1; }
+
+.filters button,
+.quick-actions button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #4ecdc4;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.filters button:hover,
+.quick-actions button:hover {
+  background-color: #45b7d1;
+}
+
+.statistics {
+  margin: 20px 0;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.search-box {
+  margin: 20px;
+}
+
+.search-box input {
+  padding: 8px;
+  width: 250px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.search-box span {
+  margin-left: 10px;
+  color: #555;
+}
+
+.notes-section {
+  margin-top: 10px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.notes-section textarea {
+  width: 90%;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  resize: none;
+}
+
+.notes-hint {
+  font-size: 12px;
+  color: #666;
+  margin-top: 5px;
+}
